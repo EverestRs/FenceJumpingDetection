@@ -1,0 +1,7 @@
+path: /path/to/person_42_yolo_format
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: person
