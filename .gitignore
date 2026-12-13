@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 *.log
 *.log.*
+run_fence_detect_wrapper.service
+run_fence_jumping_detection.sh
 logs/
 runs/
 output/
